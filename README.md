@@ -1,4 +1,4 @@
-## Hi there 👋
+**Xona Games** is an award-winning Xbox/PlayStation indie games studio, known for intense retro games, #1 in Japan shmups, and winning $190,000. Founded by [@Xonatron](https://github.com/Xonatron) and [@JDoucette](https://github.com/JDoucette).
 
 <!--
 **XonaGames/XonaGames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
