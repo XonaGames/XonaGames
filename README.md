@@ -15,9 +15,6 @@
 - [Decimation X3.5](https://xona.com/decimationx3.5/) (XB1/PS4/PC) — fixed shmup
 - [Duality ZF 双攻](https://xona.com/dualityzf/) (X360/PC) — shmup
 
-### More ###
-For more personal projects, see [Matthew Doucette](https://github.com/Xonatron) and [Jason Doucette](https://github.com/JDoucette).
-
 <!--
 **XonaGames/XonaGames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
