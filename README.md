@@ -1,4 +1,4 @@
-**Xona Games** is an award-winning Xbox/PlayStation indie games studio, known for intense retro games, #1 in Japan shmups, and winning $190,000. Founded by [@Xonatron](https://github.com/Xonatron) and [@JDoucette](https://github.com/JDoucette).
+**Xona Games** is an award-winning Xbox/PlayStation indie games studio, known for intense retro games, #1 in Japan shmups, and winning $190,000. Founded by [Matthew Doucette](https://github.com/Xonatron) and [Jason Doucette](https://github.com/JDoucette).
 
 ### Commercial Releases:
 - [Score Rush Extended 撃点](https://xona.com/scorerush/) (PS4) — dual-stick shmup
